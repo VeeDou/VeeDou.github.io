@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一念 OneThought — 隐私政策 / Privacy Policy</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --text: #1C1B18;
+      --muted: #605D56;
+      --subtle: #78746B;
+      --border: #E6E1D8;
+      --accent: #1E63B5;
+      --well: #F3EFE8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --surface: #1D1C19;
+        --text: #F2EFEA;
+        --muted: #C2BDB3;
+        --subtle: #9E988E;
+        --border: #33312C;
+        --accent: #7AB4FA;
+        --well: #25231F;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      font-size: 14px;
+      margin-bottom: 24px;
+    }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    header { margin-bottom: 28px; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .meta {
+      background: var(--well);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin: 18px 0;
+    }
+    h2 { font-size: 20px; margin: 0 0 12px; }
+    h3 { font-size: 16px; margin: 18px 0 8px; }
+    ul { margin: 8px 0 0; padding-left: 20px; }
+    li { margin: 6px 0; color: var(--muted); }
+    p { margin: 8px 0; color: var(--muted); }
+    strong { color: var(--text); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.9em;
+      background: var(--well);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+    a { color: var(--accent); }
+    footer {
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--subtle);
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html">一念 OneThought</a>
+    <a href="privacy.html">隐私政策 / Privacy</a>
+    <a href="support.html">技术支持 / Support</a>
+  </nav>
+
+  <header>
+    <h1>一念（OneThought）隐私政策</h1>
+    <div class="meta">
+      <strong>生效日期 / Effective Date：</strong>2026-12-23<br>
+      <strong>适用应用 / App：</strong>一念 OneThought（Bundle ID: <code>AiVictory.Stella3</code>）<br>
+      <strong>开发者 / Developer：</strong>Victory · <strong>联系邮箱 / Contact：</strong><a href="mailto:ax65boom@gmail.com">ax65boom@gmail.com</a>
+    </div>
+  </header>
+
+  <section class="card" lang="zh-Hans">
+    <h2>中文版（简体中文）</h2>
+    <p>一念是一款以本机存储为优先的语音记录与回望工具。我们不运营收集用户录音或文字内容的中心服务器，也不在应用内集成任何广告、追踪或第三方统计分析 SDK。</p>
+
+    <h3>1. 我们处理哪些数据、保存在哪里</h3>
+    <ul>
+      <li><strong>录音音频与转写文字：</strong>默认保存在你的 iPhone 本机应用沙盒内。</li>
+      <li><strong>iCloud 同步（可选，系统级）：</strong>当你在系统设置中为一念开启 iCloud 时，你的念头记录（文字、标题、标签、摘要与清单）以及在「录音同步」开启时的录音音频文件，会通过 Apple CloudKit 同步到你本人的 iCloud 私有数据库（Private Database）。开发者无法访问你 iCloud 私有数据库中的内容。</li>
+      <li><strong>小组件快照（仅本机）：</strong>主应用通过 App Group 共享的 <code>UserDefaults</code> 向桌面小组件提供统计计数与当日引导问题，数据仅保存在你的设备本地，不上传给开发者。</li>
+      <li><strong>API 密钥（仅本机钥匙串）：</strong>如果你自行配置第三方 AI 服务，API Key 仅保存在本机 iOS 钥匙串（Keychain）中，不会写入应用数据库，也不会同步给开发者。</li>
+      <li><strong>本机诊断日志：</strong>应用内「设置 → 关于 → 最近日志」仅保存在本机用于排查问题，默认不记录录音正文、标题或清单内容，也不会自动上传。</li>
+    </ul>
+
+    <h3>2. 你主动配置的第三方 AI 服务</h3>
+    <p>一念不要求你连接任何 AI 服务；未配置时，录音、保存、列表浏览和原声回听均可完整使用。应用内置可选预设为 <strong>OpenAI（<code>api.openai.com</code>）</strong> 与 <strong>DeepSeek（<code>api.deepseek.com</code>）</strong>（语音转文字预设 OpenAI；总结与清单、朗读支持 OpenAI 与 DeepSeek），也支持手动填写其他兼容的自定义服务地址。</p>
+    <p>仅在你明确点击同意对应「用途 + 服务地址」后，数据才会直接从你的设备发送至你所选定的服务地址，开发者不经手中转：</p>
+    <ul>
+      <li><strong>语音转文字：</strong>发送录音音频，用于生成转写文字。</li>
+      <li><strong>总结与清单：</strong>发送念头的文字、标题、标签、时间和<strong>智能清单提取要求</strong>，用于生成标题、标签、AI 整理和智能清单摘录。</li>
+      <li><strong>朗读：</strong>发送 AI 整理文本或过渡语，用于生成朗读音频。</li>
+    </ul>
+    <p>更换服务地址或在其他设备上使用时，应用会重新征求你的同意。你随时可在「设置 → 服务与支持 → AI 服务」中关闭「允许发送」或删除配置与本机密钥。第三方服务商对所接收数据的保存与使用，以其各自的隐私政策与留存条款为准：<a href="https://openai.com/policies/privacy-policy/" rel="noopener">OpenAI</a> · <a href="https://platform.deepseek.com/downloads/DeepSeek%20Privacy%20Policy.html" rel="noopener">DeepSeek</a>。</p>
+
+    <h3>3. 追踪与数据分享</h3>
+    <ul>
+      <li>我们<strong>不</strong>跨应用或网站追踪用户（<code>NSPrivacyTracking = false</code>）。</li>
+      <li>我们<strong>不</strong>出售、出租或向广告商分享你的任何数据，也不使用任何第三方分析、崩溃上报或广告 SDK。</li>
+      <li>App Privacy 清单（<code>PrivacyInfo.xcprivacy</code>）中声明的「音频数据」与「其他用户内容」仅用于实现应用功能（<code>AppFunctionality</code>），不与身份关联。</li>
+    </ul>
+
+    <h3>4. 系统权限与数据导出</h3>
+    <ul>
+      <li><strong>麦克风：</strong>仅在你主动点击或按住录音时使用。</li>
+      <li><strong>通知（可选）：</strong>仅在你开启「每日提示」时用于本地定时提醒。</li>
+      <li><strong>Obsidian 导出（可选）：</strong>仅在你手动选择文件夹并启用后写入你指定的位置，不删除其他笔记。</li>
+    </ul>
+
+    <h3>5. 数据保留与删除</h3>
+    <ul>
+      <li>你可随时删除单条念头或智能清单。删除念头会移除本机记录、关联音频文件、受影响的当日整理/摘录与朗读缓存，并在同步可用时请求删除你 iCloud 私有数据库中对应的原声记录。</li>
+      <li>删除 AI 服务配置时，应用会一并清除本机钥匙串中对应的 API Key。</li>
+      <li>卸载应用会删除本机沙盒数据；如需管理或移除 iCloud 数据，可在系统「设置 → Apple 账户 → iCloud」中操作。</li>
+    </ul>
+
+    <h3>6. 儿童隐私与联系方式</h3>
+    <p>一念不面向 13 岁以下儿童专门收集个人信息。如有重大政策变更，本页面将更新生效日期。疑问请联系 <strong>Victory</strong>：<a href="mailto:ax65boom@gmail.com">ax65boom@gmail.com</a>。</p>
+  </section>
+
+  <section class="card" lang="en">
+    <h2>English Version</h2>
+    <p>OneThought is a local-first voice journaling and reflection app. We do not operate a backend server that collects your recordings or transcripts, and the app contains no advertising, tracking, or third-party analytics SDKs.</p>
+
+    <h3>1. Data We Handle and Where It Lives</h3>
+    <ul>
+      <li><strong>Audio Recordings &amp; Transcripts:</strong> Stored locally inside the app sandbox on your iPhone by default.</li>
+      <li><strong>iCloud Sync (Optional, OS-managed):</strong> When iCloud is enabled for OneThought in iOS Settings, your notes (text, titles, tags, summaries, and lists) — and audio files when Audio Sync is enabled — sync through Apple CloudKit to your private iCloud database. The developer cannot access your private iCloud data.</li>
+      <li><strong>Widget Snapshot (On-device Only):</strong> Summary counts and daily prompt text are shared with the widget extension via App Group <code>UserDefaults</code> on your device only.</li>
+      <li><strong>API Keys (On-device Keychain Only):</strong> API keys for optional third-party AI services are stored strictly in your device's iOS Keychain.</li>
+      <li><strong>Diagnostic Logs (On-device Only):</strong> Logs under <em>Settings → About → Recent Logs</em> stay on your device, avoid note contents, and are never uploaded automatically.</li>
+    </ul>
+
+    <h3>2. Optional User-Configured AI Services</h3>
+    <p>OneThought works for recording, saving, browsing, and listening without any AI service configured. Built-in optional presets are <strong>OpenAI (<code>api.openai.com</code>)</strong> and <strong>DeepSeek (<code>api.deepseek.com</code>)</strong> (Speech-to-Text defaults to OpenAI; Summary &amp; Smart Lists and Read-Aloud TTS offer OpenAI and DeepSeek), and custom compatible endpoints are also supported.</p>
+    <p>Data leaves your device directly to the endpoint you selected <strong>only after you explicitly consent to that specific feature and endpoint</strong>:</p>
+    <ul>
+      <li><strong>Speech-to-Text:</strong> Sends audio recordings to generate transcripts.</li>
+      <li><strong>Summary &amp; Smart Lists:</strong> Sends transcript text, titles, tags, timestamps, and <strong>smart-list extraction prompt instructions</strong> to generate titles, tags, summaries, and smart list items.</li>
+      <li><strong>Read-Aloud (TTS):</strong> Sends summary or bridge text to synthesize playback audio.</li>
+    </ul>
+    <p>Changing endpoints or devices requires fresh consent. Revoke consent or delete any key at any time in <em>Settings → AI Services</em>. Third-party retention and processing follow each provider's privacy policy: <a href="https://openai.com/policies/privacy-policy/" rel="noopener">OpenAI</a> · <a href="https://platform.deepseek.com/downloads/DeepSeek%20Privacy%20Policy.html" rel="noopener">DeepSeek</a>.</p>
+
+    <h3>3. Tracking, Permissions, Retention &amp; Deletion</h3>
+    <ul>
+      <li>We do <strong>not</strong> track users across apps or websites (<code>NSPrivacyTracking = false</code>), sell data, or include third-party analytics/ad SDKs.</li>
+      <li>Microphone access is used only while recording; notifications are local-only reminders when Daily Prompts are enabled; optional Obsidian export writes only to the folder you pick.</li>
+      <li>Deleting a thought removes the local record, associated audio files, affected daily summaries/extractions, and cached narration audio, and requests removal of corresponding audio assets from your private iCloud database when syncing is available.</li>
+      <li>Local data and diagnostic logs remain until you delete them or uninstall the app. Deleting an AI service configuration removes its API key from the local Keychain. Manage iCloud storage in iOS <em>Settings → Apple Account → iCloud</em>.</li>
+    </ul>
+
+    <h3>4. Children's Privacy &amp; Contact</h3>
+    <p>OneThought is not directed at children under 13. Questions about this policy? Contact <strong>Victory</strong> at <a href="mailto:ax65boom@gmail.com">ax65boom@gmail.com</a> or visit <a href="support.html">Support</a>.</p>
+  </section>
+
+  <footer>© 2026 Victory · OneThought / 一念</footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Victory — 应用页面</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --text: #1C1B18;
+      --muted: #605D56;
+      --border: #E6E1D8;
+      --accent: #1E63B5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --surface: #1D1C19;
+        --text: #F2EFEA;
+        --muted: #C2BDB3;
+        --border: #33312C;
+        --accent: #7AB4FA;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px 18px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 26px;
+    }
+    h1 { font-size: 24px; margin: 0 0 8px; }
+    p { margin: 0 0 20px; color: var(--muted); line-height: 1.6; }
+    .links { display: grid; gap: 10px; }
+    a.tile {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 13px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 500;
+    }
+    a.tile span { color: var(--accent); font-size: 14px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Victory</h1>
+  <p>应用官方静态页面 / Public app pages</p>
+  <div class="links">
+    <a class="tile" href="./onethought/index.html">一念 · OneThought <span>主页 →</span></a>
+    <a class="tile" href="./onethought/privacy.html">隐私政策 / Privacy Policy <span>查看 →</span></a>
+    <a class="tile" href="./onethought/support.html">技术支持 / Support <span>查看 →</span></a>
+  </div>
+</main>
+</body>
+</html>

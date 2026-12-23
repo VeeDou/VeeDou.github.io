@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>一念 OneThought — 技术支持 / Support</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #FAF8F4;
+      --surface: #FFFFFF;
+      --text: #1C1B18;
+      --muted: #605D56;
+      --subtle: #78746B;
+      --border: #E6E1D8;
+      --accent: #1E63B5;
+      --well: #F3EFE8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141311;
+        --surface: #1D1C19;
+        --text: #F2EFEA;
+        --muted: #C2BDB3;
+        --subtle: #9E988E;
+        --border: #33312C;
+        --accent: #7AB4FA;
+        --well: #25231F;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 56px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif;
+      line-height: 1.72;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    nav { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; margin-bottom: 24px; }
+    nav a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    nav a:hover { text-decoration: underline; }
+    h1 { font-size: 28px; line-height: 1.25; margin: 0 0 12px; letter-spacing: -0.02em; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 22px;
+      margin: 18px 0;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    h3 { font-size: 15px; margin: 16px 0 4px; color: var(--text); }
+    p { margin: 6px 0; color: var(--muted); }
+    a { color: var(--accent); }
+    .contact-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      background: var(--accent);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    @media (prefers-color-scheme: dark) {
+      .contact-btn { color: #0E1520; }
+    }
+    footer { margin-top: 28px; font-size: 13px; color: var(--subtle); text-align: center; }
+  </style>
+</head>
+<body>
+<main>
+  <nav>
+    <a href="index.html">一念 OneThought</a>
+    <a href="privacy.html">隐私政策 / Privacy</a>
+    <a href="support.html">技术支持 / Support</a>
+  </nav>
+
+  <h1>技术支持与联系 / Support</h1>
+
+  <section class="card">
+    <h2>联系开发者 / Contact</h2>
+    <p><strong>开发者 / Developer：</strong>Victory</p>
+    <p><strong>邮箱 / Email：</strong><a href="mailto:ax65boom@gmail.com">ax65boom@gmail.com</a></p>
+    <p>反馈问题时，欢迎附上应用版本（「设置」页底部）及脱敏后的诊断日志（「设置 → 关于 → 最近日志 → 右上角复制脱敏日志」）。日志默认不包含录音正文、标题或密钥。</p>
+    <a class="contact-btn" href="mailto:ax65boom@gmail.com?subject=%E4%B8%80%E5%BF%B5%20(OneThought)%20%E6%94%AF%E6%8C%81">发送邮件 / Email Support</a>
+  </section>
+
+  <section class="card">
+    <h2>常见问题 / FAQ</h2>
+
+    <h3>不配置 AI 服务也能用吗？ / Can I use OneThought without an AI key?</h3>
+    <p>可以。录音、本地保存、原声回听、按时间回望与手动编辑在未配置任何 AI 服务时均可完整使用。AI 服务仅在你主动填写并同意发送范围后才会启用。</p>
+
+    <h3>支持哪些内置 AI 服务？ / Which AI presets are built in?</h3>
+    <p>「设置 → 服务与支持 → AI 服务」内置 <strong>OpenAI</strong>（<code>api.openai.com</code>）与 <strong>DeepSeek</strong>（<code>api.deepseek.com</code>，总结与官方语音合成 <code>/v1/tools/tts</code>），并支持填写其他兼容的自定义 Base URL。API Key 仅保存在本机 iOS 钥匙串中。</p>
+
+    <h3>录音存在哪里？换机怎么同步？ / Storage &amp; iCloud Sync</h3>
+    <p>录音默认保存在设备本机沙盒。开启系统 iCloud 与应用内「录音同步」后，元数据与音频会通过 Apple CloudKit 同步到你本人的 iCloud 私有数据库。</p>
+
+    <h3>如何删除我的数据？ / How do I delete my data?</h3>
+    <p>在应用内左滑或进入详情即可删除单条念头，同时会清理关联原声、受影响的当日总结/摘录、朗读缓存并请求清理 iCloud 对应原声；在 AI 服务详情页可一键删除配置与钥匙串密钥；也可在系统「设置 → Apple 账户 → iCloud」中管理一念的数据。</p>
+  </section>
+
+  <footer>© 2026 Victory · <a href="privacy.html">隐私政策 / Privacy Policy</a></footer>
+</main>
+</body>
+</html>
